@@ -1,0 +1,5 @@
+app_name,store_id,intent,group
+Microsoft 365 Copilot,9WZDNCRD29V9,Required,All Devices
+Company Portal,9WZDNCRFJB8,Required,All Devices
+Microsoft Teams,XP8BT8DW290MPQ,Available,All Users
+Old VPN Client,com.example.oldvpn,Uninstall,Legacy Devices

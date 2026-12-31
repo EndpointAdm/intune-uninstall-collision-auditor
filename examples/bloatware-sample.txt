@@ -1,0 +1,7 @@
+# Sample legacy debloat list (package names a removal script strips).
+# Microsoft.MicrosoftOfficeHub is the dangerous stale entry here:
+# it now belongs to Microsoft 365 Copilot.
+Microsoft.BingNews
+Microsoft.GamingApp
+Microsoft.MicrosoftOfficeHub
+Clipchamp.Clipchamp
